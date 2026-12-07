@@ -580,7 +580,7 @@ November 20th, 2024
 
 ### Object Recognition Update
 
-*Release date to be determined*
+December 7th, 2026
 
 - Updated object recognition behavior.
     - Removed the existing object recognition implementation from real-time and pre-recorded mode.
